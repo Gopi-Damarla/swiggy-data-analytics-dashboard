@@ -216,14 +216,4 @@ storytelling
 **Focus:** Sales Analytics \| Business Intelligence \| Dashboard
 Development \| Data Visualization
 
-⭐ Portfolio Summary
 
-**Swiggy Data Analytics Dashboard** is an interactive Excel BI project
-that transforms **197K+ order records** into an executive-level view of
-revenue, order volume, customer value, ratings, category mix, and
-geographic performance. Using **PivotTables, PivotCharts, slicers, KPI
-cards, and time-based analysis**, the dashboard enables stakeholders to
-move from high-level performance monitoring to detailed business
-exploration. The project demonstrates a practical approach to converting
-transactional data into **actionable business intelligence and decision
-support**.
